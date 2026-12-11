@@ -1,4 +1,4 @@
 interface:
   display_name: "仁和竖屏快剪"
-  short_description: "在本地剪辑会计口播与课堂实拍，制作动态字幕、图解、音效并批量验片"
-  default_prompt: "用 $renhe-video-edit 把这批口播和实拍剪成竖屏信息流，按主题设计动效、核对字幕并交付审片包。"
+  short_description: "在本地剪辑会计口播与课堂实拍，制作动态字幕、图解、音效，批量验片并在定稿后配套交付封面"
+  default_prompt: "用 $renhe-video-edit 把这批口播和实拍剪成竖屏信息流，按主题设计动效、核对字幕并交付审片包。定稿后自动为每条成片配好封面并一起交付。"
